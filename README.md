@@ -36,6 +36,7 @@
 </div>
 
 # 🚀 News
+- **[2026/11]:** 📢 [MultiFly dataset](https://markus-42.github.io/multifly/) released: A real-world multimodal aerial dataset with RGB, thermal, LiDAR, Radar.
 - **[2026/07]:** [Firefly segmentation model](https://huggingface.co/models/markus-42/SegFly-Firefly)  released on HuggingFace 🤗
 - **[2026/07]:** [SegFly RGB-Thermal dataset](https://huggingface.co/datasets/markus-42/SegFly)  released on HuggingFace 🤗
 - **[2026/06]:** SegFly accepted to ECCV 2026 🥳
@@ -48,8 +49,9 @@
 3. [SegFly Dataset Documentation](#3-segfly-dataset-documentation)
 4. [Firefly Model: RGB and Thermal Semantic Segmentation](#4-firefly-model-rgb-and-thermal-semantic-segmentation)
 5. [RGB-Thermal Image Registration](#5-rgb-thermal-image-registration)
-6. [Citation](#6-citation)
-7. [License](#7-license)
+6. [Other Datasets](#6-other-datasets)
+7. [Citation](#7-citation)
+8. [License](#8-license)
 
 
 # 1. Abstract
@@ -221,7 +223,13 @@ This achieves a strong cross-modal semantic registration accuracy of **87.05%** 
 For detailed explanations, please refer to the our SegFly paper.
 
 
-# 6. Citation
+# 6. Other Datasets
+- **[OccuFly](https://markus-42.github.io/publications/2026/occufly/) [CVPR 2026 Oral]:** SegFly builds on OccuFly, which is a real-world aerial RGB dataset for semantic scene completion (i.e. 3D semantic voxel grids) and metric monocular depth estimation.
+
+- **[MultiFly](https://markus-42.github.io/multifly/):** A separate real-world multimodal aerial dataset with RGB-thermal-LiDAR-Radar modalities and cross-modal semantic consistency.
+
+
+# 7. Citation
 
 If this repository or our work was helpful to you, we would appreciate citing our papers and giving the repository a star ⭐
 
@@ -246,6 +254,6 @@ Since SegFly is based on the [OccuFly dataset](https://markus-42.github.io/publi
 }
 ```
 
-# 7. License
+# 8. License
 
 This work is licensed under the [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/). See the LICENSE file for the full legal terms.
